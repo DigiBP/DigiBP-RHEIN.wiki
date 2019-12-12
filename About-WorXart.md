@@ -1,4 +1,3 @@
-# About worXart
 worXart was founded in 2011 with a simple and clear vision: to be the catalyst of innovation, creating better code every day. worXart is a Swiss small and medium-sized software developing firm with 60 employees. 
 
 ## Vision
