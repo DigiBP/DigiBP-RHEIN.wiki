@@ -1,6 +1,6 @@
 Welcome to the DigiBP-RHEIN wiki!
 
 
-###Vision### 
+### Vision ### 
 
-### Mission###  
+### Mission ###  
