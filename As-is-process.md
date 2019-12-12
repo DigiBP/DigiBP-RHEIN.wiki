@@ -6,4 +6,3 @@ The process starts at the worXart hiring department, where a job vacancy was ide
 
 ![20191016_Strategic Process Model](https://user-images.githubusercontent.com/56949532/69006831-4db75a80-0935-11ea-9af0-a1d41e28185a.png)
 
-## To-be process
