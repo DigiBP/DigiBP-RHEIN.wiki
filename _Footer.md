@@ -1,2 +1,2 @@
-Editors: Teyfik Agac, Sebastian Kluthe and Pamela Streisguth. 
+Editors: Teyfik Agac, Sebastian Kluthe and Pamela Streisguth. Module: DigiBP, Sponsor: FHNW
 
