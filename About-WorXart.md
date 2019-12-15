@@ -6,5 +6,6 @@ worXart was founded in 2011 with a simple and clear vision: to be the catalyst o
 ## Mission
 >Our mission is to empower people with great software. As a trusted advisor we help our ecosystem of customers, partners and contributors to solve complex problems. 
 
-## Ambition 2020
-Due to its size and limited resources available, worXart has introduced a company-wide process automation initative called "Ambition 2020" aiming to continuously automate some of its major business processes. After an indepth internal analysis, worXart has decided to start with the automation of its hiring process.
+## Milestones
+
+<img width="1060" alt="Bildschirmfoto 2019-12-15 um 22 00 39" src="https://user-images.githubusercontent.com/56949532/70868985-7a877d80-1f86-11ea-81b4-c66d77f3b532.png">
