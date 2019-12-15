@@ -7,7 +7,7 @@ worXart was founded in 2004 with a simple and clear vision: to be the catalyst o
 >Our mission is to empower people with great software. As a trusted advisor we help our ecosystem of customers, partners and contributors to solve complex problems. 
 
 ## Milestones
-worXart has since its foundation, reached many important milestones. In the year 2008 worXart has earned the Microsoft partner of the year arward. In 2011 worXart has for the first time opened offices outside of Switzerland. With its Berlin office worXart aims to address its clients in Germany. In 2014 worXart has gained the digital Switzerland award, due to its innovative software products. In 2019 a new initiative will reinvent the company. The process automation initiative will automate business processes, aiming for a better experience for its customers and the whole organization.
+worXart has since its foundation, reached many important milestones. In the year 2008 worXart has earned the Microsoft partner of the year arward. In 2011 worXart has for the first time opened offices outside of Switzerland. With its Berlin office worXart aims to address its clients in Germany and Austria. In 2014 worXart has gained the digital Switzerland award, due to its innovative software products. In 2019 a new initiative will reinvent the company. The process automation initiative will automate business processes, aiming for a better experience for its customers and the whole organization.
 
 
 <img width="1059" alt="Bildschirmfoto 2019-12-15 um 22 39 05" src="https://user-images.githubusercontent.com/56949532/70869490-bf61e300-1f8b-11ea-8868-2599352b56cb.png">
