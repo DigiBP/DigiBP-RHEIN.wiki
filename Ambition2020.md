@@ -5,4 +5,5 @@ Due to its size and limited resources available, worXart has introduced a compan
 The recruitment of new employees is strategicaly important for a company. Finding the best candidate to fill a vacancy, that also fits the prevailing worXart company culture, is a challenge. Several stakeholders are in involved in the recruitment process, such as employees from the human resource (HR) department and the hiring department, where a job opening has to be filled.
 
 ## Project Plan ##
-<img width="779" alt="Bildschirmfoto 2019-12-15 um 23 40 59" src="https://user-images.githubusercontent.com/56949532/70870524-a578ce00-1f94-11ea-8fcd-20db46683255.png">
+<img width="780" alt="Bildschirmfoto 2019-12-16 um 12 21 21" src="https://user-images.githubusercontent.com/56949532/70903194-a5adb380-1ffe-11ea-971e-bbed88763461.png">
+
