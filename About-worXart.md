@@ -1,4 +1,4 @@
-worXart was founded in 2004 with a simple and clear vision: to be the catalyst of innovation, creating better code every day. worXart is a Swiss small and medium-sized software developing firm with 90 employees. worXart serves its clients with user-friendly, custom software with a focus on customers in the banking and finance sector. In order to develop the best software for its clients, worXart works closely with its ecosystem of partners as per example with Microsoft.
+worXart was founded in 2004 with a simple and clear vision: to be the catalyst of innovation, creating better code every day. worXart is a Swiss small and medium-sized software developing firm with 90 employees. worXart serves its clients with user-friendly, custom software with a focus on customers in the banking and finance sector. In order to develop the best software for its clients, worXart works closely with its ecosystem of partners as per example with Megasoft.
 
 ## Vision
 >Our vision is to be the catalyst of innovation, creating better code every day
