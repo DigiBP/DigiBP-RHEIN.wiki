@@ -1,11 +1,11 @@
-Due to its size and limited resources available, worXart has introduced a company-wide process automation initative, called "Ambition2020" aiming to automate a business processes. After an indepth internal analysis, worXart has decided to start with the automation of its employee recruitment process
+Due to its size and limited resources available, worXart has introduced a company-wide process automation initative, called "Ambition2020" aiming to automate major business processes. After an indepth internal analysis, worXart has decided to start with the automation of its employee recruitment process
 
 ## Employee recruitment ##
 
 The recruitment of new employees is strategicaly important for a company. Finding the best candidate to fill a vacancy, that also fits the prevailing worXart company culture, is a challenge. Several stakeholders are in involved in the recruitment process, such as employees from the human resource (HR) department and the hiring department, where a job opening has to be filled.
 
 ## Project Plan ##
-The initati
+The project plan for the automation of the employee recruitment process, startet with the kick-off meeting on September 19th. In the first kick-off phase the project team was formed and the scope of the project defined. In the second phase, the execution of the project started required by the project scope. Hence, the process models were created. In the third phase, the integration of the services taks was done. The project was closely monitore to make sure it will move along as planned. In the fourth phase, a project report was established. In the last phase the project was delivered and closed by a final presentation on December 19th of the project devliverables in front of the worXart management.  
 <img width="779" alt="Bildschirmfoto 2019-12-16 um 12 27 10" src="https://user-images.githubusercontent.com/56949532/70903785-f2de5500-1fff-11ea-8e3a-9ace29a0a0c3.png">
 
 
