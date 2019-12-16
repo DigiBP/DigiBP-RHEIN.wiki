@@ -4,7 +4,7 @@ worXart was founded in 2004 with a simple and clear vision: to be the catalyst o
 >Our vision is to be the catalyst of innovation, creating better code every day
 
 ## Mission
->Our mission is to empower people with great software. As a trusted advisor we help our ecosystem of customers, partners, and contributors to solving complex problems. 
+>Our mission is to empower people with great software. As a trusted advisor we help our ecosystem of customers, partners, and contributors to solve complex problems 
 
 ## Milestones
 worXart has since its foundation, reached many important milestones. In the year 2008 worXart has earned the Microsoft partner of the year award. In 2011 worXart has for the first time opened offices outside of Switzerland. With its Berlin office worXart aims to address its clients in Germany and Austria. In 2014 worXart has gained the digital Switzerland award, due to its innovative software products. In 2019 a new initiative will reinvent the company. The process automation initiative aims to automate business processes, aiming for a better experience for its customers and the whole organization.
