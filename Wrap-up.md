@@ -1,5 +1,5 @@
 ### Conclusion
-
+U+02713
 
 ### Future commits 
 
