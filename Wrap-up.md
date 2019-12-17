@@ -1,7 +1,7 @@
 ### Conclusion
-- [✅] More efficient
-- [✅] Faster time-to-interview
-- [✅] Continuous communication
+- [✅ More efficient
+- [✅ Faster time-to-interview
+- [✅ Continuous communication
 
 
 ### Future commits 
