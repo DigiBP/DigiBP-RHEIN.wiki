@@ -1,4 +1,4 @@
-### Conclusion
+### Outcome
 ✅ More efficient    
 ✅ Faster time-to-interview    
 ✅ Continuous communication      
