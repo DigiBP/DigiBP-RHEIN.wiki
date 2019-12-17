@@ -1,5 +1,8 @@
 ### Conclusion
-U+02713
+- [x] More efficient
+- [x] Faster time-to-interview
+- [x] Continuous communication
+
 
 ### Future commits 
 
