@@ -11,8 +11,8 @@ The project plan for the automation of the employee recruitment process started 
 ## Project Team ##
 For the project, the following expert team has been gathered. 
 
-*Sebastian Kluthe sebastian.kluthe@students.fhnw.ch      
-*Teyfik Agac tefik.agac@students.fhnw.ch      
-*Pamela Streisguth pamela.streisguth@students.fhnw.ch    
+<li>Teyfik Agac tefik.agac@students.fhnw.ch    
+<li>Sebastian Kluthe sebastian.kluthe@students.fhnw.ch      
+<li>Pamela Streisguth pamela.streisguth@students.fhnw.ch    
 
 
