@@ -24,3 +24,4 @@ All depending services/repositories can be accessed through the admin panel in T
 
 The prototype handbook is available [here](https://drive.google.com/file/d/1VGEypaoeDbE1ic0juV6k3Z_wnwJA9Bev/view?usp=sharing).
 
+The automation overview is available [here](https://drive.google.com/file/d/1mQCaT5xv__uBswRsziFh3iNZvmjMQLQV/view?usp=sharing)
