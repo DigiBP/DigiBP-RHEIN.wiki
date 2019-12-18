@@ -10,7 +10,9 @@ Having analyzed the different process steps, the project team came to the conclu
 <img width="897" alt="Bildschirmfoto 2019-12-18 um 22 30 00" src="https://user-images.githubusercontent.com/56949532/71124905-27ac0100-21e6-11ea-9f30-d4ba8c5241ca.png">
 
 ### Inception of the process
+At the worXart hiring department, a job vacancy was identified. The line manager raises a recruitment request, defines the position and outlines the job requirements and skills needed to perform the job. Later on, HR creates 
 
+a job advertisement. 
 ### Prototype Access
 For the current instance prototype, the following account information is provided:
 
