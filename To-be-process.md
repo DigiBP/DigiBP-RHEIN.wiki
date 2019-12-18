@@ -9,3 +9,14 @@ Next steps for the project will involve process optimization and tool selection.
 Having analyzed the different process steps, the project team came to the conclusion to set the focus on digitalizing and automating one specific area of the process. 
 
 <img width="897" alt="Bildschirmfoto 2019-12-18 um 22 30 00" src="https://user-images.githubusercontent.com/56949532/71124905-27ac0100-21e6-11ea-9f30-d4ba8c5241ca.png">
+
+### Prototype Access
+For the current instance prototype, the following account information is provided:
+
+Application: Trello (trello.com)
+Account Name: digibprhein.gmail.com
+Password: 3ffing-password
+
+All depending services/repositories can be accessed through the admin panel in Trello (purple band).
+
+The prototype handbook is available [here](https://drive.google.com/file/d/1VGEypaoeDbE1ic0juV6k3Z_wnwJA9Bev/view?usp=sharing).
