@@ -31,7 +31,8 @@
 
 
 ### Future commits 
-
+- automatic publishing of job advert on linkedIn and xing & facebook
+- automatic publishing of job advert 
 
 
 ### Contributing to Ambition 2020  
