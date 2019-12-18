@@ -6,4 +6,4 @@ The as-is process starts at the worXart hiring department, where a job vacancy w
 
 Having analyzed the different process steps, the project team came to the conclusion to set the focus on a specific part of the process. This includes the identification of the need for support until the decision if the applicant is suitable, as outlined in the picture below.
 
-<img width="1168" alt="Bildschirmfoto 2019-12-18 um 20 12 37" src="https://user-images.githubusercontent.com/56949532/71117630-c9c3ed00-21d6-11ea-8921-1b357a25ae2b.png">
+<img width="1247" alt="Bildschirmfoto 2019-12-18 um 21 19 06" src="https://user-images.githubusercontent.com/56949532/71120308-6c329f00-21dc-11ea-8bca-660f10bef67e.png">
