@@ -1,4 +1,4 @@
-Due to its size and limited resources available, worXart has introduced a company-wide process automation initiative, called "Ambition 2025" aiming to automate major business processes. After an in-depth internal analysis, worXart has decided to start with the automation of its employee recruitment process
+Due to its size and limited resources available, worXart has introduced a company-wide process automation initiative, called "Ambition 2025" aiming to automate major business processes. After an in-depth internal analysis, worXart has decided to start with the automation of its employee recruitment process, as a first transformation project.
 
 ## Employee recruitment ##
 
