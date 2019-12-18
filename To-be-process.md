@@ -10,6 +10,8 @@ Having analyzed the different process steps, the project team came to the conclu
 
 <img width="897" alt="Bildschirmfoto 2019-12-18 um 22 30 00" src="https://user-images.githubusercontent.com/56949532/71124905-27ac0100-21e6-11ea-9f30-d4ba8c5241ca.png">
 
+### Inception of the process
+
 ### Prototype Access
 For the current instance prototype, the following account information is provided:
 
@@ -21,4 +23,3 @@ All depending services/repositories can be accessed through the admin panel in T
 
 The prototype handbook is available [here](https://drive.google.com/file/d/1VGEypaoeDbE1ic0juV6k3Z_wnwJA9Bev/view?usp=sharing).
 
-Inception of process
