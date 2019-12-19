@@ -114,6 +114,8 @@ For the current instance prototype, the following account information is provide
 - Application: Trello (trello.com)
 - Application: Integromat (integromat.com)
 - Application: Dialogflow (dialogflow.com)
+- Application: Kommunicate (kommunicate.io)
+- Application: Google Drive (drive.google.com)
 - Account Name: digibprhein.gmail.com
 - Password: 3ffing-password
 
