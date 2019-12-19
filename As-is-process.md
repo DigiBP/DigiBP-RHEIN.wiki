@@ -4,9 +4,6 @@ The as-is process starts at the worXart hiring department, where a job vacancy w
 <img width="1144" alt="Bildschirmfoto 2019-12-19 um 07 40 49" src="https://user-images.githubusercontent.com/56949532/71150941-01608280-2233-11ea-8584-f964ac68319c.png">
 
 
-
-![20191016_Strategic Process Model](https://user-images.githubusercontent.com/56949532/69006831-4db75a80-0935-11ea-9af0-a1d41e28185a.png)
-
 Having analyzed the different process steps, the project team came to the conclusion to set the focus on digitalizing and automating one specific area of the process. The focus begins with the start event "identification of the need for support" until the "decision if the applicant is suitable", as outlined in the picture below. Please check the [To-be process](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process) for further details.
 
 <img width="1247" alt="Bildschirmfoto 2019-12-18 um 21 19 06" src="https://user-images.githubusercontent.com/56949532/71120308-6c329f00-21dc-11ea-8bca-660f10bef67e.png">
