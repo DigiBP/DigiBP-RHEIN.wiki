@@ -59,8 +59,8 @@ Once HR has screened an applicant, the prospective line manager will receive a n
 ### Pre-interview
 When the applicant logs in to worXart's portal to fill out the application questionnaire, he will also have to chance to communicate with a chatbot. The chatbot serves as a first option, where a pre-interview can take place. The candidate will receive the following questions:
 
-| Parameter| Entity| Question
-| --- | --- |          
+| Parameter| Entity| Question | 
+| --- | --- |   --- |         
 | `Job` | @Job | What type of job do you want? | 
 | `Workload` | @Workload | Are you looking for part-time or full-time employment? | 
 | `Education` | @Education| What is your highest level of education?  | 
