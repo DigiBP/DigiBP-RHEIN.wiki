@@ -1,6 +1,6 @@
 ### Outcome
 
-Having compared the as-is process with the to-be process following automation improvements have been done. 
+Having compared the as-is process with the to-be process, following automation improvements have been done. 
 
 |ID|Task|As-Is|Task|To-Be|Time savings|
 |---|---|---|---|---|---|
