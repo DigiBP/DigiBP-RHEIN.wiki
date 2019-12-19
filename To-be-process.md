@@ -43,7 +43,8 @@ In the last step, the applicant is then asked to upload his CV and recommendatio
 
 
 ### Managing applicants
-
+When a new application is received, the HR and line managers defined in the job posting will receive a notification by mail.
+All information provided by the applicant (job portal and chatbot) will be available in a new dashboard entry under “New Applicants”.
 
 
 ### Prototype Access
