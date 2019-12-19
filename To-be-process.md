@@ -27,6 +27,11 @@ Once the checklist is completed, the position is available in the job portal unt
 - this text is highlighted in red
 ```
 
+<text font-size="16" x="10" y="20">
+    <tspan fill="red">Hello</tspan>,
+    <tspan fill="green">world</tspan>!
+  </text>
+</svg>
 
 
 
