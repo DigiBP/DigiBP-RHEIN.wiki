@@ -5,6 +5,7 @@
 [Data flow job posting](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#data-flow-job-posting)
 [Prototype Access](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#prototype-access)
 
+
 ### To-be strategic process model
 
 The aim of the project is to improve the process by applying optimization methods and where deemed useful implementation of automated, digital processes.
