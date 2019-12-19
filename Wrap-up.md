@@ -1,5 +1,7 @@
 ### Outcome
 
+Having compared the as-is process with the to-be process following automation improvements have been done. 
+
 |ID|Task|As-Is|Task|To-Be|Time savings|
 |---|---|---|---|---|---|
 | 1 | <img width="300" alt="Bildschirmfoto 2019-12-09 um 04 27 47" src="https://user-images.githubusercontent.com/56949532/70405109-5d115b80-1a3c-11ea-8837-1ba72dfb08b5.png">| <li> Department identifies need for filling a position and sends information on the position to HR | <img width="300" alt="Bildschirmfoto 2019-12-09 um 04 37 18" src="https://user-images.githubusercontent.com/56949532/70405482-a4e4b280-1a3d-11ea-8756-6ff946e57216.png">| <li> Department identifies need for filling a position and sends predefined information on the position to HR |   |
