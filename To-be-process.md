@@ -23,6 +23,8 @@ Once a new card has been created, the included checklist will take you through t
 ### Application process
 <img width="512" alt="Bildschirmfoto 2019-12-19 um 02 40 19" src="https://user-images.githubusercontent.com/56949532/71137558-eb3dcc80-2208-11ea-9273-6c8fc9443d2c.png">
 
+<img width="521" alt="Bildschirmfoto 2019-12-19 um 02 37 54" src="https://user-images.githubusercontent.com/56949532/71137600-158f8a00-2209-11ea-8108-c4345d2a6e56.png">
+
 
 ### Managing applicants
 
