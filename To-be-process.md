@@ -16,7 +16,7 @@ The aim of the project is to improve the process by applying optimization method
 
 ![20191106_Business_Process_Model_ToBe](https://user-images.githubusercontent.com/56949532/69168873-b4847180-0af7-11ea-8477-a08704fe8d98.png)
 
-Having analyzed the different process steps, the project team came to the conclusion as mentioned in [as-is process](https://github.com/DigiBP/DigiBP-RHEIN/wiki/As-is-process) to set the focus on digitalizing and automating one specific area of the process. 
+Having analyzed the different process steps, the project team came to the conclusion as mentioned in [As-is process](https://github.com/DigiBP/DigiBP-RHEIN/wiki/As-is-process) to set the focus on digitalizing and automating one specific area of the process. 
 
 <img width="897" alt="Bildschirmfoto 2019-12-18 um 22 30 00" src="https://user-images.githubusercontent.com/56949532/71124905-27ac0100-21e6-11ea-9f30-d4ba8c5241ca.png">
 
