@@ -1,4 +1,4 @@
-Due to its size and limited resources available, worXart's CEO Simon Wellington, has introduced a company-wide process automation and digitalization initiative, called "Ambition 2025" aiming to automate and to further digitalize major business processes. After an in-depth internal analysis, worXart's CEO has decided to start with the automation of its employee recruitment process, as a first transformation project.
+Due to its size and limited resources available, worXart's CEO Simon Wellington has introduced a company-wide process automation and digitalization initiative, called "Ambition 2025" aiming to automate and to further digitalize major business processes. After an in-depth internal analysis, worXart's CEO has decided to start with the automation of its employee recruitment process, as a first transformation project. For this challenging project, a dedicated project team has been put in place. 
 
 ## Employee recruitment ##
 
