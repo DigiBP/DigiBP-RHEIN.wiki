@@ -18,16 +18,14 @@ The premade template can be accessed from the list of open positions(marked by a
 
 <img width="305" alt="Bildschirmfoto 2019-12-19 um 02 05 37" src="https://user-images.githubusercontent.com/56949532/71136142-2093eb80-2204-11ea-86ae-56cbd064f801.png">
 
-Once you have created a new card, the included checklist will take you through the needed steps. The job posting to be attached should be a single A4 page as defined by company CD to be posted to our social media accounts ```diff
-- this text is highlighted in red
+Once you have created a new card, the included checklist will take you through the needed steps. The job posting to be attached should be a single A4 page as defined by company CD to be posted to our social media accounts 
+```diff
+- not yet implemented
 ```
 The due date will define when applications are closed.
 Once the checklist is completed, the position is available in the job portal until the due date is reached. 
 
-```diff
-+ this text is highlighted in green
-- this text is highlighted in red
-```
+
 
 
 
