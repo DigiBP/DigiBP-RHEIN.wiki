@@ -40,7 +40,7 @@ Since the transformation project group focused only on a specific area in the hi
 
 ### In summary
 
-❗ In the next step, the focus should be set on creating an own company website with a job portal      
+❗ Next the focus should be set on creating an own company website with a job portal      
 ❗ Automatic publishing of job advertisements on LinkedIn and xing etc. should be created       
 ❗ Post-evaluation of the pre-interviews should be initiated         
 ❗ There should be some assisting services, to support when deciding on the suitability of the candidate        
