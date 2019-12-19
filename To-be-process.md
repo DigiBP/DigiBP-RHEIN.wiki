@@ -25,6 +25,7 @@ The premade template can be accessed from the list of open positions (marked by 
 <img width="305" alt="Bildschirmfoto 2019-12-19 um 02 05 37" src="https://user-images.githubusercontent.com/56949532/71136142-2093eb80-2204-11ea-86ae-56cbd064f801.png">
 
 Once a new card has been created, the included checklist will take you through the needed steps. The job posting to be attached should be a single A4 page as defined by company CD to be posted to the worXart's social media accounts (not yet implemented). The due date will define when applications are closed. Once the checklist is completed, the position is available in the job portal until the due date is reached. 
+<img width="596" alt="Bildschirmfoto 2019-12-19 um 02 57 39" src="https://user-images.githubusercontent.com/56949532/71138396-a5cece80-220b-11ea-9952-020b05bbd101.png">
 
 ### Application process
 Since the checklist now is completed, the application is visible in the job portal as depicted below. The applicant has now the chance to apply for the position.
