@@ -13,7 +13,7 @@ Having compared the as-is process with the to-be process, following digitalizati
 | 7 | <img width="112" alt="Bildschirmfoto 2019-12-09 um 04 10 41" src="https://user-images.githubusercontent.com/56949532/70404385-21759200-1a3a-11ea-8526-246237403c69.png">|<li> HR checks applications/ documents on completeness |<img width="109" alt="Bildschirmfoto 2019-12-09 um 04 56 54" src="https://user-images.githubusercontent.com/56949532/70406260-72888480-1a40-11ea-94cc-43ad550d8dbd.png">|<li> The applications are automatically checked, with incomplete documents person cannot apply via job portal | 10 min |
 | 8 | <img width="109" alt="Bildschirmfoto 2019-12-09 um 04 18 01" src="https://user-images.githubusercontent.com/56949532/70404597-e9bb1a00-1a3a-11ea-83c7-d44ff31bd5e1.png">| <li> In case of missing documents HR has to manually request them | | <li> This should not happen since applicant has to tick the box when applying on job portal, that he provided all documents| 5 min  |
 | 9 |  | No pre-interview was available before. If it would be done, it would have been manually |<img width="108" alt="Bildschirmfoto 2019-12-09 um 05 08 50" src="https://user-images.githubusercontent.com/56949532/70406758-10c91a00-1a42-11ea-8b8c-aff2d184d4de.png"> | <li> An online and automatic pre-interview is held |  60 min |
-| 10 | |  | | Total time savings | approx. 2 h 55 min  |
+| 10 | |  | | Total time savings approx. | 2 h 55 min  |
 
 ### In short 
 
@@ -36,7 +36,7 @@ Since the transformation project group focused only on a specific area in the hi
 | 15 |  <img width="109" alt="Bildschirmfoto 2019-12-06 um 21 10 47" src="https://user-images.githubusercontent.com/56949532/70354449-d1e36a80-186f-11ea-8958-bf3fbfa991aa.png"> | <li>  Interview 2 is held | <img width="109" alt="Bildschirmfoto 2019-12-06 um 21 10 47" src="https://user-images.githubusercontent.com/56949532/70354449-d1e36a80-186f-11ea-8958-bf3fbfa991aa.png"> | <li> Interview process cannot be automated due to importance of candidate cooperation |   |
 | 16 | |   |  <img width="110" alt="Bildschirmfoto 2019-12-06 um 21 11 03" src="https://user-images.githubusercontent.com/56949532/70354560-238bf500-1870-11ea-92d7-bcb852021414.png">|  <li> Summary of Interview is automattically done | 30 min  |
 | 17 |<img width="109" alt="Bildschirmfoto 2019-12-06 um 21 11 19" src="https://user-images.githubusercontent.com/56949532/70354745-b331a380-1870-11ea-8ce5-d448e645b047.png"> | <li>Final candidate evaluation is done  |<img width="109" alt="Bildschirmfoto 2019-12-06 um 21 11 19" src="https://user-images.githubusercontent.com/56949532/70354745-b331a380-1870-11ea-8ce5-d448e645b047.png">| <li> Final candidate evaluation is done, cannot be automated |   |
-| 10 | |  | | Total time savings approx. | approx.  1 h 40 min  |
+| 10 | |  | | Total time savings approx. | 1 h 40 min  |
 
 
 - automatic publishing of job advert on LinkedIn and xing & facebook
