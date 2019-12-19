@@ -15,7 +15,7 @@ Having compared the as-is process with the to-be process, following digitalizati
 | 9 |  | No pre-interview was available before. If it would be done, it would have been manually |<img width="108" alt="Bildschirmfoto 2019-12-09 um 05 08 50" src="https://user-images.githubusercontent.com/56949532/70406758-10c91a00-1a42-11ea-8b8c-aff2d184d4de.png"> | <li> An online and automatic pre-interview is held |  60 min |
 | 10 | |  | | Total time savings approx. | 2 h 55 min  |
 
-### In short 
+### In summary 
 
 ✅ More efficient    
 ✅ Faster time-to-interview    
@@ -24,7 +24,7 @@ Having compared the as-is process with the to-be process, following digitalizati
 
 ### Future commits 
 
-Since the transformation project group focused only on a specific area in the hiring process, beginning with the start event "identification of the need for support" until the "decision if the applicant is suitable", there potential to further automate and digitalize the rest of the process. Below you can find recommendations on improvements and time-savings potential.
+Since the transformation project group focused only on a specific area in the hiring process, beginning with the start event "identification of the need for support" until the "decision if the applicant is suitable", there exists potential to further automate and digitalize the rest of the process. Below you can find recommendations on improvements and time-savings potential.
 
 |ID|Task|As-Is|Task|To-Be|Time savings|
 |---|---|---|---|---|---|
@@ -38,10 +38,11 @@ Since the transformation project group focused only on a specific area in the hi
 | 17 |<img width="109" alt="Bildschirmfoto 2019-12-06 um 21 11 19" src="https://user-images.githubusercontent.com/56949532/70354745-b331a380-1870-11ea-8ce5-d448e645b047.png"> | <li>Final candidate evaluation is done  |<img width="109" alt="Bildschirmfoto 2019-12-06 um 21 11 19" src="https://user-images.githubusercontent.com/56949532/70354745-b331a380-1870-11ea-8ce5-d448e645b047.png">| <li> Final candidate evaluation is done, cannot be automated |   |
 | 10 | |  | | Total time savings approx. | 1 h 40 min  |
 
+### In summary
 
-- automatic publishing of job advert on LinkedIn and xing & facebook
-- automatic publishing of job advert 
-
+❗ In the next step, the focus should be set creating an own company website with an own employee portal 
+❗  Automatic publishing of job advertisements on LinkedIn and xing & facebook should be created
+❗
 
 ### Contributing to Ambition 2020  
  
