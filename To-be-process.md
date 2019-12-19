@@ -1,6 +1,6 @@
 [To-be strategic process model](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#to-be-strategic-process-model)                
-[How to post a new job in trello](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#how-to-post-a-new-job-in-trello)
-[Application process]
+[How to post a new job in trello](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#how-to-post-a-new-job-in-trello)       
+[Application process](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#how-to-post-a-new-job-in-trello)       
 [Managing applicants]
 [Prototype Access]
 
