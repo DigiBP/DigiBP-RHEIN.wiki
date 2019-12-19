@@ -20,6 +20,8 @@ Having analyzed the different process steps, the project team came to the conclu
 
 <img width="897" alt="Bildschirmfoto 2019-12-18 um 22 30 00" src="https://user-images.githubusercontent.com/56949532/71124905-27ac0100-21e6-11ea-9f30-d4ba8c5241ca.png">
 
+Please consult the Github repository Folder Assignment 2 for the modeling artifact.
+
 ### Inception of the process
 One day in a department of worXart an employee has retired or quit the job and the position has to be filled with a new employee. Once a job vacancy was identified, the line manager can select the job requirements and skills needed from an already predefined template from a list of possible open positions. These options are found on a tool called Trello.
 
