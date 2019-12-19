@@ -59,6 +59,22 @@ Once HR has screened an applicant, the prospective line manager will receive a n
 ### Pre-interview
 When the applicant logs in to worXart's portal to fill out the application questionnaire, he will also have to chance to communicate with a chatbot. The chatbot serves as a first option, where a pre-interview can take place. The candidate will receive the following questions:
 
+| Parameter| Entity| Question
+| --- | --- |          
+| `Job` | @Job | What type of job do you want? | 
+| `Workload` | @Workload | Are you looking for part-time or full-time employment? | 
+| `Education` | @Education| What is your highest level of education?  | 
+| `Field of Study`| @FieldOfStudy| What is your field of study?  | 
+| `Duration` | @Duration | How many years of experience do you have?  | 
+| `Starting Month` | @sys.date | On which date could you start to work?  | 
+| `Salary` |  @sys.number | What is your salary expectation?  | 
+| `Skills` |  @sys.any | Can you list a skill you've been getting into? | 
+| `Motivation` |  @sys.any | Why do you want to work for this organization? | 
+| `Weakness` |  @sys.any | What is your most challenging weakness? | 
+| `Strength` |  @sys.any | What is your greatest strength?  | 
+| `Email` |  @sys.email | Can you provide the e-mail address with which you applied for this position? | 
+| `Appointment` |  @sys.date-time | When would you be availabe for a first interview? | 
+
 ### Data flow job posting
 <img width="781" alt="Bildschirmfoto 2019-12-19 um 03 24 59" src="https://user-images.githubusercontent.com/56949532/71139692-3064fd00-220f-11ea-9b29-2c5dfdc8153f.png">
 
