@@ -1,6 +1,9 @@
 ### As-is strategic process model 
 The as-is process starts at the worXart hiring department, where a job vacancy was identified. The line manager raises a recruitment request, defines the position and outlines the job requirements and skills needed to perform the job. Later on, HR creates a job advertisement. Afterward, the advertisement is reviewed by the hiring department. It will be decided, if the advertisement needs to be reworked or if the advertisement is accepted. If the advertisement is accepted, it will be manually published on different hiring websites. The applicants are now able to submit their applications. After having received the applications, potential candidates will be identified. HR will manually check the documents for completeness. In the case of missing documents, HR will ask the applicants for the missing documents. The applicants will hand in missing documents, which will again be collected and manually checked by HR. If the resumé fits the open position, a first interview will be initiated. If the applicant still matches the job profile, a second interview may be scheduled. Hence, a candidate evaluation will be done. If the candidate continues to be a fit for the vacancy, contract negotiations will start. Depending on the outcome, a contract is signed or another applicant may be considered instead. Once the hiring process is over, the onboarding activities can be planned and executed. All of these steps are performed manually. 
 
+<img width="1144" alt="Bildschirmfoto 2019-12-19 um 07 40 49" src="https://user-images.githubusercontent.com/56949532/71150941-01608280-2233-11ea-8584-f964ac68319c.png">
+
+
 
 ![20191016_Strategic Process Model](https://user-images.githubusercontent.com/56949532/69006831-4db75a80-0935-11ea-9af0-a1d41e28185a.png)
 
