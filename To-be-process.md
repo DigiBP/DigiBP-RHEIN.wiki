@@ -59,7 +59,15 @@ Once HR has screened an applicant, the prospective line manager will receive a n
 - Integromat watches the “Job Posting” list for new job postings (11)        
 - When a new job posting comes in, the submitted information is stored in the job database (12/13)     
 - A script running within the job posting database updates the list of active job postings in the candidate portal (gForm) to exclude jobs where the application deadline has passed.             
-- In a future version, the edited job posting (single page pdf) can be posted on social media accounts (output node of 13).           
+- In a future version, the edited job posting (single page pdf) can be posted on social media accounts (output node of 13).  
+
+### Data flow application process
+
+<img width="441" alt="Bildschirmfoto 2019-12-19 um 03 28 52" src="https://user-images.githubusercontent.com/56949532/71139864-c4cf5f80-220f-11ea-9dca-e06bd5a0a01a.png"> 
+ 
+- An applicant logs in to our portal (gForm) and fills out the application questionnaire, assisted by a chatbot(4/3).        
+- The questionnaire includes upload prompts for cover letter, cv and work reference.    
+- All this information is stored in the database (gDrive).              
 
 ### Prototype Access
 For the current instance prototype, the following account information is provided:
