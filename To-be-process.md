@@ -67,7 +67,17 @@ Once HR has screened an applicant, the prospective line manager will receive a n
  
 - An applicant logs in to our portal (gForm) and fills out the application questionnaire, assisted by a chatbot(4/3).        
 - The questionnaire includes upload prompts for cover letter, cv and work reference.    
-- All this information is stored in the database (gDrive).              
+- All this information is stored in the database (gDrive).   
+
+### Data consolidation
+
+<img width="781" alt="Bildschirmfoto 2019-12-19 um 03 33 28" src="https://user-images.githubusercontent.com/56949532/71140067-6eaeec00-2210-11ea-89d3-a2e253f4a85c.png">
+
+- Integromat watches the “Applicant” list for new entries (5)       
+- A confirmation mail is sent to the applicant (16)      
+- A new list entry for the applicant is created in Trello, including links to uploaded documents
+(6)    
+          
 
 ### Prototype Access
 For the current instance prototype, the following account information is provided:
