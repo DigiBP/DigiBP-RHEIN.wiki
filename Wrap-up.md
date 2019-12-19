@@ -20,7 +20,7 @@ Having compared the as-is process with the to-be process, following digitalizati
 ✅ More efficient    
 ✅ Faster time-to-interview    
 ✅ Continuous communication      
-✅ Better selection process
+✅ Better candidate selection process
 
 ### Future commits 
 
