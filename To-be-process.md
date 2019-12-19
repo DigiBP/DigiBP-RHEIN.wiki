@@ -13,11 +13,19 @@ Having analyzed the different process steps, the project team came to the conclu
 One day in a department of worXart an employee has retired and the position has to be filled with a new employee. Once a job vacancy was identified, the line manager can select the job requirements and skills needed from an already predefined template from a list of possible open positions. These options are found on a tool called trello.
 
 
-### How to post a new job 
-The premade template can be accessed from the list of open positions (marked by a red square in the picture below). 
+### How to post a new job in trello
+The premade template can be accessed from the list of open positions(marked by a red square in the picture below). 
 
 <img width="305" alt="Bildschirmfoto 2019-12-19 um 02 05 37" src="https://user-images.githubusercontent.com/56949532/71136142-2093eb80-2204-11ea-86ae-56cbd064f801.png">
 
+Once you have created a new card, the included checklist will take you through the needed steps. The job posting to be attached should be a single A4 page as defined by company CD to be posted to our social media accounts (not yet implemented).
+The due date will define when applications are closed.
+Once the checklist is completed, the position is available in the job portal until the due date is reached. 
+
+```diff
++ this text is highlighted in green
+- this text is highlighted in red
+```
 
 
 
@@ -25,9 +33,6 @@ The premade template can be accessed from the list of open positions (marked by 
 
 
 
-
-
-a job advertisement. 
 ### Prototype Access
 For the current instance prototype, the following account information is provided:
 
