@@ -24,7 +24,7 @@ Having compared the as-is process with the to-be process, following digitalizati
 
 ### Future commits 
 
-Since the transformation project group focused only on a specific area in the hiring process, beginning with the start event "identification of the need for support" until the "decision if the applicant is suitable", we would like do further automate and digitalize the rest of the process. Below you can find some recommendations on improvements and potential time-savings. 
+Since the transformation project group focused only on a specific area in the hiring process, beginning with the start event "identification of the need for support" until the "decision if the applicant is suitable", there potential to further automate and digitalize the rest of the process. Below you can find recommendations on improvements and time-savings potential.
 
 |ID|Task|As-Is|Task|To-Be|Time savings|
 |---|---|---|---|---|---|
