@@ -1,6 +1,6 @@
 [To-be strategic process model](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#to-be-strategic-process-model)                
-[How to post a new job in trello](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#how-to-post-a-new-job-in-trello)       
-[Application process](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#how-to-post-a-new-job-in-trello)       
+[How to post a new job in Trello](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#how-to-post-a-new-job-in-Trello)       
+[Application process](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#how-to-post-a-new-job-in-Trello)       
 [Managing applicants](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#managing-applicants)        
 [Prototype Access](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#prototype-access)
 
@@ -16,10 +16,10 @@ Having analyzed the different process steps, the project team came to the conclu
 <img width="897" alt="Bildschirmfoto 2019-12-18 um 22 30 00" src="https://user-images.githubusercontent.com/56949532/71124905-27ac0100-21e6-11ea-9f30-d4ba8c5241ca.png">
 
 ### Inception of the process
-One day in a department of worXart an employee has retired or quit the job and the position has to be filled with a new employee. Once a job vacancy was identified, the line manager can select the job requirements and skills needed from an already predefined template from a list of possible open positions. These options are found on a tool called trello.
+One day in a department of worXart an employee has retired or quit the job and the position has to be filled with a new employee. Once a job vacancy was identified, the line manager can select the job requirements and skills needed from an already predefined template from a list of possible open positions. These options are found on a tool called Trello.
 
 
-### How to post a new job in trello
+### How to post a new job in Trello
 The premade template can be accessed from the list of open positions (marked by a red square in the picture below). 
 
 <img width="305" alt="Bildschirmfoto 2019-12-19 um 02 05 37" src="https://user-images.githubusercontent.com/56949532/71136142-2093eb80-2204-11ea-86ae-56cbd064f801.png">
