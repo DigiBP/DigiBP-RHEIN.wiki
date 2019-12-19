@@ -20,7 +20,9 @@ The premade template can be accessed from the list of open positions(marked by a
 
 Once a new card has been created, the included checklist will take you through the needed steps. The job posting to be attached should be a single A4 page as defined by company CD to be posted to the worXart's social media accounts (not yet implemented). The due date will define when applications are closed. Once the checklist is completed, the position is available in the job portal until the due date is reached. 
 
+### Application process
 
+### Managing applicants
 
 
 
