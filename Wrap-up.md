@@ -1,6 +1,6 @@
 ### Outcome
 
-|Id|Title|As-Is|Title|To-Be|Used Tools|
+|ID|Task|As-Is|Task|To-Be|Time savings|
 |---|---|---|---|---|---|
 | 1 | <img width="300" alt="Bildschirmfoto 2019-12-09 um 04 27 47" src="https://user-images.githubusercontent.com/56949532/70405109-5d115b80-1a3c-11ea-8837-1ba72dfb08b5.png">| <li> Department identifies need for filling a position and sends information on the position to HR | <img width="300" alt="Bildschirmfoto 2019-12-09 um 04 37 18" src="https://user-images.githubusercontent.com/56949532/70405482-a4e4b280-1a3d-11ea-8756-6ff946e57216.png">| <li> Department identifies need for filling a position and sends predefined information on the position to HR |   |
 | 2 | <img width="200" alt="Bildschirmfoto 2019-12-09 um 03 53 51" src="https://user-images.githubusercontent.com/56949532/70403610-a01d0000-1a37-11ea-9221-05bedb56e57f.png"> | <li> HR creates a job advertisement | <img width="109" alt="Bildschirmfoto 2019-12-06 um 20 58 04" src="https://user-images.githubusercontent.com/56949532/70352324-305a1a00-186b-11ea-8430-d1e3ac7f6f3c.png">|<li> HR creates a job advertisement |   |
