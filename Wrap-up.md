@@ -24,6 +24,8 @@ Having compared the as-is process with the to-be process following automation im
 
 ### Future commits 
 
+Since the transformation project group focused only on a specific area in the hiring process, beginning with the start event "identification of the need for support" until the "decision if the applicant is suitable", we would like do further automate and digitalize the rest of the process. Below you can find some recommendations on improvements and potential time-savings. 
+
 |ID|Task|As-Is|Task|To-Be|Time savings|
 |---|---|---|---|---|---|
 | 10 | | |<img width="111" alt="Bildschirmfoto 2019-12-09 um 05 14 44" src="https://user-images.githubusercontent.com/56949532/70406975-d4e28480-1a42-11ea-8d12-03d861774bec.png"> | <li>  Post-evaluation of the pre-interviews is done|   |
