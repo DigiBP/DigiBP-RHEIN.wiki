@@ -1,11 +1,11 @@
 [To-be strategic process model](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#to-be-strategic-process-model)                
 [How to post a new job in Trello](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#how-to-post-a-new-job-in-Trello)       
-[Application process](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#how-to-post-a-new-job-in-Trello)       
-[Managing applicants](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#managing-applicants)           
-[Data flow job posting](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#data-flow-job-posting)
-[Data flow application process](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#data-flow-application-process)
-[Data consolidation](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#data-consolidation)     
-[Prototype Access](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#prototype-access)
+[Application process](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#how-to-post-a-new-job-in-Trello)               
+[Managing applicants](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#managing-applicants)                  
+[Data flow job posting](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#data-flow-job-posting)        
+[Data flow application process](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#data-flow-application-process)          
+[Data consolidation](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#data-consolidation)            
+[Prototype Access](https://github.com/DigiBP/DigiBP-RHEIN/wiki/To-be-process#prototype-access)       
 
 
 ### To-be strategic process model
