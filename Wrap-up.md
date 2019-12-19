@@ -4,7 +4,7 @@ Having compared the as-is process with the to-be process, following digitalizati
 
 |ID|Task|As-Is|Task|To-Be|Time savings|
 |---|---|---|---|---|---|
-| 1 | <img width="300" alt="Bildschirmfoto 2019-12-09 um 04 27 47" src="https://user-images.githubusercontent.com/56949532/70405109-5d115b80-1a3c-11ea-8837-1ba72dfb08b5.png">| <li> Department identifies need for filling a position and sends information on the position to HR | <img width="300" alt="Bildschirmfoto 2019-12-09 um 04 37 18" src="https://user-images.githubusercontent.com/56949532/70405482-a4e4b280-1a3d-11ea-8756-6ff946e57216.png">| <li> Department identifies need for filling a position and sends predefined information on the position to HR | 20 min|  |
+| 1 | <img width="400" alt="Bildschirmfoto 2019-12-09 um 04 27 47" src="https://user-images.githubusercontent.com/56949532/70405109-5d115b80-1a3c-11ea-8837-1ba72dfb08b5.png">| <li> Department identifies need for filling a position and sends information on the position to HR | <img width="400" alt="Bildschirmfoto 2019-12-09 um 04 37 18" src="https://user-images.githubusercontent.com/56949532/70405482-a4e4b280-1a3d-11ea-8756-6ff946e57216.png">| <li> Department identifies need for filling a position and sends predefined information on the position to HR | 20 min|  |
 | 2 | <img width="200" alt="Bildschirmfoto 2019-12-09 um 03 53 51" src="https://user-images.githubusercontent.com/56949532/70403610-a01d0000-1a37-11ea-9221-05bedb56e57f.png"> | <li> HR creates a job advertisement | <img width="109" alt="Bildschirmfoto 2019-12-06 um 20 58 04" src="https://user-images.githubusercontent.com/56949532/70352324-305a1a00-186b-11ea-8430-d1e3ac7f6f3c.png">|<li> Job advertisment is automatically done by line manager no HR involvement needed | 30 min  |
 | 3 | <img width="110" alt="Bildschirmfoto 2019-12-09 um 03 57 58" src="https://user-images.githubusercontent.com/56949532/70403765-26394680-1a38-11ea-9426-68d4778cca8c.png">| <li> HR reviews the advertisement with the department |  |  <li> Consulting the department is no longer needed due to predefined information on position | 20 min  |
 | 4 |<img width="110" alt="Bildschirmfoto 2019-12-09 um 04 00 32" src="https://user-images.githubusercontent.com/56949532/70403911-921baf00-1a38-11ea-95bf-42ac8d86f737.png">| <li> HR publishes advertisement manually | <img width="109" alt="Bildschirmfoto 2019-12-06 um 20 54 23" src="https://user-images.githubusercontent.com/56949532/70352483-862ec200-186b-11ea-96b2-2e8462096b96.png">|<li>The advertisement gets automatically published on multiple platforms (Xing, LinkedIn, etc.) *not yet implemented*  | 10 min |
@@ -40,7 +40,7 @@ Since the transformation project group focused only on a specific area in the hi
 
 ### In summary
 
-❗ In the next step, the focus should be set on creating an own company website with an employee portal      
+❗ In the next step, the focus should be set on creating an own company website with a job portal      
 ❗ Automatic publishing of job advertisements on LinkedIn and xing etc. should be created       
 ❗ Post-evaluation of the pre-interviews should be initiated         
 ❗ There should be some assisting services, to support when deciding on the suitability of the candidate        
