@@ -16,6 +16,9 @@ One day in a department of worXart an employee has retired and the position has 
 ### How to post a new job 
 The premade template can be accessed from the list of open positions (marked by a red square in the picture below). 
 
+<img width="305" alt="Bildschirmfoto 2019-12-19 um 02 05 37" src="https://user-images.githubusercontent.com/56949532/71136142-2093eb80-2204-11ea-86ae-56cbd064f801.png">
+
+
 
 
 
