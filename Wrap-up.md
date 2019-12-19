@@ -43,7 +43,7 @@ Since the transformation project group focused only on a specific area in the hi
 ❗ Next, the focus should be set on creating an own company website with a job portal      
 ❗ Automatic publishing of job advertisements on LinkedIn and xing etc. should be created       
 ❗ Post-evaluation of the pre-interviews should be initiated         
-❗ There should be assisting services, to support when deciding on the suitability of the candidate        
+❗ There should be assisting services, to support when deciding on the suitability of the candidate. In our Github repository, you will find a decision table of employees at worXart, who could be attending the interview and help in the decision of the suitability of the candidate.         
 
 ### Contributing to Ambition 2020  
  
