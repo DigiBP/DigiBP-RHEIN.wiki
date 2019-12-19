@@ -20,7 +20,7 @@ Having compared the as-is process with the to-be process following automation im
 ✅ More efficient    
 ✅ Faster time-to-interview    
 ✅ Continuous communication      
-
+✅ Better selection process
 
 ### Future commits 
 - automatic publishing of job advert on LinkedIn and xing & facebook
