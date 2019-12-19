@@ -32,7 +32,11 @@ Once a new card has been created, the included checklist will take you through t
 Since the checklist now is completed, the application is visible in the job portal as depicted below. The applicant has now the chance to apply for the position.
 <img width="512" alt="Bildschirmfoto 2019-12-19 um 02 40 19" src="https://user-images.githubusercontent.com/56949532/71137558-eb3dcc80-2208-11ea-9273-6c8fc9443d2c.png">
 
+The applicant is asked some more questions such as which position he is applying for,  workload expectations, educational degree, and he is asked to upload his cover letter. 
+
 <img width="510" alt="Bildschirmfoto 2019-12-19 um 02 42 50" src="https://user-images.githubusercontent.com/56949532/71137735-74ed9a00-2209-11ea-9940-3cf3a7358706.png">
+
+In the last step, the applicant is then asked to upload his CV and recommendation letter onto the portal.
 
 <img width="509" alt="Bildschirmfoto 2019-12-19 um 02 45 43" src="https://user-images.githubusercontent.com/56949532/71137829-b41beb00-2209-11ea-9bf7-273eb551db78.png">
 
