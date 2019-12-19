@@ -1,3 +1,9 @@
+To-be strategic process model
+How to post a new job in trello
+Application process
+Managing applicants
+Prototype Access
+
 ### To-be strategic process model
 
 The aim of the project is to improve the process by applying optimization methods and where deemed useful implementation of automated, digital processes.
