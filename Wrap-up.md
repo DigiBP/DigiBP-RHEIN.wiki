@@ -36,7 +36,7 @@ Since the transformation project group focused only on a specific area in the hi
 | 15 |  <img width="109" alt="Bildschirmfoto 2019-12-06 um 21 10 47" src="https://user-images.githubusercontent.com/56949532/70354449-d1e36a80-186f-11ea-8958-bf3fbfa991aa.png"> | <li>  Interview 2 is held | <img width="109" alt="Bildschirmfoto 2019-12-06 um 21 10 47" src="https://user-images.githubusercontent.com/56949532/70354449-d1e36a80-186f-11ea-8958-bf3fbfa991aa.png"> | <li> Interview process cannot be automated due to importance of candidate cooperation |   |
 | 16 | |   |  <img width="110" alt="Bildschirmfoto 2019-12-06 um 21 11 03" src="https://user-images.githubusercontent.com/56949532/70354560-238bf500-1870-11ea-92d7-bcb852021414.png">|  <li> Summary of Interview is automattically done | 30 min  |
 | 17 |<img width="109" alt="Bildschirmfoto 2019-12-06 um 21 11 19" src="https://user-images.githubusercontent.com/56949532/70354745-b331a380-1870-11ea-8ce5-d448e645b047.png"> | <li>Final candidate evaluation is done  |<img width="109" alt="Bildschirmfoto 2019-12-06 um 21 11 19" src="https://user-images.githubusercontent.com/56949532/70354745-b331a380-1870-11ea-8ce5-d448e645b047.png">| <li> Final candidate evaluation is done, cannot be automated |   |
-| 10 | |  | | Total time savings | 2 h 55 min  |
+| 10 | |  | | Total time savings |   |
 
 
 - automatic publishing of job advert on LinkedIn and xing & facebook
