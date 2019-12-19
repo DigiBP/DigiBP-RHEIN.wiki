@@ -112,6 +112,8 @@ applicant dossier in Trello (21)
 For the current instance prototype, the following account information is provided:
 
 - Application: Trello (trello.com)
+- Application: Integromat (integromat.com)
+- Application: Dialogflow (dialogflow.com)
 - Account Name: digibprhein.gmail.com
 - Password: 3ffing-password
 
