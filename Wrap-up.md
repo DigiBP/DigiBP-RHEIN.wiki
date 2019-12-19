@@ -23,6 +23,9 @@ Having compared the as-is process with the to-be process following automation im
 ✅ Better selection process
 
 ### Future commits 
+
+|ID|Task|As-Is|Task|To-Be|Time savings|
+|---|---|---|---|---|---|
 | 10 | | |<img width="111" alt="Bildschirmfoto 2019-12-09 um 05 14 44" src="https://user-images.githubusercontent.com/56949532/70406975-d4e28480-1a42-11ea-8d12-03d861774bec.png"> | <li>  Post-evaluation of the pre-interviews is done|   |
 | 11 | <img width="110" alt="Bildschirmfoto 2019-12-09 um 04 19 16" src="https://user-images.githubusercontent.com/56949532/70404763-5209fb80-1a3b-11ea-8f77-7fc13315cc3c.png"> | <li> Invite for interview 1 will be sent manually|  <img width="111" alt="Bildschirmfoto 2019-12-06 um 21 09 15" src="https://user-images.githubusercontent.com/56949532/70353501-cb53f380-186d-11ea-95a9-9b91b8a9d193.png">|<li> Invite for interview 1 will be automatically sent |   |
 | 12 |  <img width="111" alt="Bildschirmfoto 2019-12-06 um 21 09 32" src="https://user-images.githubusercontent.com/56949532/70353803-85e3f600-186e-11ea-815b-b670c4015353.png"> | <li> HR helds interview 1 with the candidate |  <img width="111" alt="Bildschirmfoto 2019-12-06 um 21 09 32" src="https://user-images.githubusercontent.com/56949532/70353803-85e3f600-186e-11ea-815b-b670c4015353.png"> |<li> Interview process cannot be automated due to importance of candidate cooperation |   |
