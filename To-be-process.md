@@ -76,10 +76,10 @@ When the applicant logs in to worXart's portal to fill out the application quest
 | `Email` |  @sys.email | Can you provide the e-mail address with which you applied for this position? | 
 | `Appointment` |  @sys.date-time | When would you be available for a first interview? | 
 
-The below image shows the kommunikcate.io web interface of worXart's chatbot created on dialog flow
 
 <img width="399" alt="Bildschirmfoto 2019-12-19 um 04 47 28" src="https://user-images.githubusercontent.com/56949532/71143395-b5a1df00-221a-11ea-9e92-720356e95b9e.png">
 
+The above image shows the kommunikcate.io web interface of worXart's chatbot created on dialog flow
 
 ### Data flow job posting
 <img width="781" alt="Bildschirmfoto 2019-12-19 um 03 24 59" src="https://user-images.githubusercontent.com/56949532/71139692-3064fd00-220f-11ea-9b29-2c5dfdc8153f.png">
