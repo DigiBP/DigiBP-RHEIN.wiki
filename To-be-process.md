@@ -54,7 +54,7 @@ All information provided by the applicant (job portal and chatbot) will be avail
 As an HR manager, you are expected to review the application within 2 weeks after submission and forward it to the line manager by dragging the Trello card to the “HR Screened” section.
 <img width="291" alt="Bildschirmfoto 2019-12-19 um 03 14 32" src="https://user-images.githubusercontent.com/56949532/71139325-28588d80-220e-11ea-8221-009b7125db8f.png">
 
-Once HR has screened an applicant, the prospective line manager will receive a notification by mail (not yet implemented). As line manager, you are expected to review the application within a week after screening by HR.
+Once HR has screened an applicant, the prospective line manager will receive a notification by mail (not yet implemented). As a line manager, you are expected to review the application within a week after screening by HR.
 
 ### Data flow job posting
 <img width="781" alt="Bildschirmfoto 2019-12-19 um 03 24 59" src="https://user-images.githubusercontent.com/56949532/71139692-3064fd00-220f-11ea-9b29-2c5dfdc8153f.png">
@@ -69,7 +69,7 @@ Once HR has screened an applicant, the prospective line manager will receive a n
 <img width="441" alt="Bildschirmfoto 2019-12-19 um 03 28 52" src="https://user-images.githubusercontent.com/56949532/71139864-c4cf5f80-220f-11ea-9dca-e06bd5a0a01a.png"> 
  
 - An applicant logs in to our portal (gForm) and fills out the application questionnaire, assisted by a chatbot(4/3).        
-- The questionnaire includes upload prompts for cover letter, cv and work reference.    
+- The questionnaire includes upload prompts for the cover letter, cv and work reference.    
 - All this information is stored in the database (gDrive).   
 
 ### Data consolidation
@@ -84,8 +84,8 @@ Once HR has screened an applicant, the prospective line manager will receive a n
 <img width="779" alt="Bildschirmfoto 2019-12-19 um 03 33 40" src="https://user-images.githubusercontent.com/56949532/71140200-d82efa80-2210-11ea-9f84-30d8f1143d8a.png">
 
 - Integromat also notifies the HR manager of the new applicant (9)
-- The applicant ID (mail adress) is used to extract the chat logs (20) and attach them to the
-applicant dossier in Trelo (21)
+- The applicant ID (mail address) is used to extract the chat logs (20) and attach them to the
+applicant dossier in Trello (21)
   
           
 
