@@ -57,7 +57,7 @@ As an HR manager, you are expected to review the application within 2 weeks afte
 Once HR has screened an applicant, the prospective line manager will receive a notification by mail (not yet implemented). As a line manager, you are expected to review the application within a week after screening by HR.
 
 ### Pre-interview
-When the applicant logs in to worXart's portal to fill out the application questionnaire, he will also have to chance to communicate with a chatbot. The chatbot serves as a first option, where a pre-interview can take place. 
+When the applicant logs in to worXart's portal to fill out the application questionnaire, he will also have to chance to communicate with a chatbot. The chatbot serves as a first option, where a pre-interview can take place. The candidate will receive the following questions:
 
 ### Data flow job posting
 <img width="781" alt="Bildschirmfoto 2019-12-19 um 03 24 59" src="https://user-images.githubusercontent.com/56949532/71139692-3064fd00-220f-11ea-9b29-2c5dfdc8153f.png">
