@@ -13,7 +13,7 @@ Having compared the as-is process with the to-be process following automation im
 | 7 | <img width="112" alt="Bildschirmfoto 2019-12-09 um 04 10 41" src="https://user-images.githubusercontent.com/56949532/70404385-21759200-1a3a-11ea-8526-246237403c69.png">|<li> HR checks applications/ documents on completeness |<img width="109" alt="Bildschirmfoto 2019-12-09 um 04 56 54" src="https://user-images.githubusercontent.com/56949532/70406260-72888480-1a40-11ea-94cc-43ad550d8dbd.png">|<li> The applications are automatically checked, with incomplete documents person cannot apply via job portal | 10 min |
 | 8 | <img width="109" alt="Bildschirmfoto 2019-12-09 um 04 18 01" src="https://user-images.githubusercontent.com/56949532/70404597-e9bb1a00-1a3a-11ea-83c7-d44ff31bd5e1.png">| <li> In case of missing documents HR has to manually request them | | <li> This should not happen since applicant has to tick the box when applying on job portal, that he provided all documents| 5 min  |
 | 9 |  | No pre-interview was available before. If it would be done, it would habe been manually |<img width="108" alt="Bildschirmfoto 2019-12-09 um 05 08 50" src="https://user-images.githubusercontent.com/56949532/70406758-10c91a00-1a42-11ea-8b8c-aff2d184d4de.png"> | <li> An online and automatic pre-interview is held |  60 |
-| 10 | |  | | Total time saving | 2 h 55 min  |
+| 10 | |  | | Total time savings | 2 h 55 min  |
 
 ### In short 
 
