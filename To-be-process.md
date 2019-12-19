@@ -45,7 +45,9 @@ In the last step, the applicant is then asked to upload his CV and recommendatio
 ### Managing applicants
 When a new application is received, the HR and line managers defined in the job posting will receive a notification by mail.
 All information provided by the applicant (job portal and chatbot) will be available in a new dashboard entry under “New Applicants”.
+<img width="293" alt="Bildschirmfoto 2019-12-19 um 03 14 11" src="https://user-images.githubusercontent.com/56949532/71139228-e4fe1f00-220d-11ea-833d-2aac838149ec.png">
 
+As an HR manager, you are expected to review the application within 2 weeks after submission and forward it to the line manager by dragging the Trello card to the “HR Screened” section.
 
 ### Prototype Access
 For the current instance prototype, the following account information is provided:
