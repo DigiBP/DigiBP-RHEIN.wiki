@@ -40,8 +40,8 @@ Since the transformation project group focused only on a specific area in the hi
 
 ### In summary
 
-❗ In the next step, the focus should be set creating an own company website with an own employee portal 
-❗  Automatic publishing of job advertisements on LinkedIn and xing & facebook should be created
+❗ In the next step, the focus should be set creating an own company website with an own employee portal      
+❗  Automatic publishing of job advertisements on LinkedIn and xing & facebook should be created       
 ❗
 
 ### Contributing to Ambition 2020  
