@@ -76,7 +76,14 @@ Once HR has screened an applicant, the prospective line manager will receive a n
 - Integromat watches the “Applicant” list for new entries (5)       
 - A confirmation mail is sent to the applicant (16)      
 - A new list entry for the applicant is created in Trello, including links to uploaded documents
-(6)    
+(6)  
+
+<img width="779" alt="Bildschirmfoto 2019-12-19 um 03 33 40" src="https://user-images.githubusercontent.com/56949532/71140200-d82efa80-2210-11ea-9f84-30d8f1143d8a.png">
+
+- Integromat also notifies the HR manager of the new applicant (9)
+- The applicant ID (mail adress) is used to extract the chat logs (20) and attach them to the
+applicant dossier in Trelo (21)
+  
           
 
 ### Prototype Access
