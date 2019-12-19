@@ -74,7 +74,9 @@ When the applicant logs in to worXart's portal to fill out the application quest
 | `Weakness` |  @sys.any | What is your most challenging weakness? | 
 | `Strength` |  @sys.any | What is your greatest strength?  | 
 | `Email` |  @sys.email | Can you provide the e-mail address with which you applied for this position? | 
-| `Appointment` |  @sys.date-time | When would you be availabe for a first interview? | 
+| `Appointment` |  @sys.date-time | When would you be available for a first interview? | 
+
+The below image shows the kommunikcate.io web interface of worXart's chatbot created on dialog flow
 
 <img width="399" alt="Bildschirmfoto 2019-12-19 um 04 47 28" src="https://user-images.githubusercontent.com/56949532/71143395-b5a1df00-221a-11ea-9e92-720356e95b9e.png">
 
